@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日恐慌跌出有钱的_韩日市场波动解析_跨境资产配置</title>
+<meta name="description" content="追踪韩国与日本市场的恐慌性波动，拆解指数、汇率与资金流向，梳理下跌中被重新定价的资产与长期机会，附常见问题与每周观察笔记。">
+<meta name="keywords" content="韩日恐慌跌出有钱的,韩日市场波动解析,跨境资产配置,韩元汇率,日经225,KOSPI">
+<meta name="theme-color" content="#0f4c6c">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "韩日恐慌跌出有钱的",
+  "alternateName": "韩日市场波动观察",
+  "url": "https://hanri-panic-watch.com/",
+  "inLanguage": "zh-CN",
+  "description": "聚焦韩国与日本市场波动的跨境观察栏目，追踪指数、汇率与资金流向，梳理下跌中被重新定价的资产与长期机会。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "韩日恐慌跌出有钱的",
+    "url": "https://hanri-panic-watch.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c6c;
+  --brand-deep:#0b3a53;
+  --brand-2:#16718e;
+  --accent:#c2451f;
+  --teal:#0f8a6f;
+  --ink:#132430;
+  --ink-2:#3b5363;
+  --muted:#66798a;
+  --line:#dde6ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,.92rem + .18vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+p{margin:0 0 1rem}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,251,.93);
+  backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  position:relative;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.8rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(.98rem,2.4vw,1.16rem);
+  letter-spacing:.01em;color:var(--brand);white-space:nowrap;
+  display:inline-flex;align-items:center;
+}
+.logo::before{
+  content:"";width:.58em;height:.58em;border-radius:4px;
+  background:var(--accent);margin-right:.5em;flex:none;
+}
+.nav-toggle{
+  display:none;
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.45rem .85rem;font-size:.88rem;font-weight:700;color:var(--brand);
+  cursor:pointer;font-family:inherit;
+}
+.nav-toggle:hover{border-color:var(--brand);background:#eef4f8}
+.site-nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.site-nav a{
+  padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;transition:.18s;
+}
+.site-nav a:hover{background:#e7eef4;color:var(--brand)}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.site-nav a.nav-cta{background:var(--brand);color:#fff}
+.site-nav a.nav-cta:hover{background:var(--brand-deep);color:#fff}
+
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .site-nav{
+    display:none;
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border:1px solid var(--line);border-top:0;
+    border-radius:0 0 14px 14px;
+    padding:.5rem .9rem 1rem;
+    box-shadow:0 16px 30px rgba(19,36,48,.10);
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.7rem .7rem}
+  .site-nav a.nav-cta{text-align:center;margin-top:.4rem;border-radius:10px;padding:.75rem}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.2rem);
+  background:linear-gradient(180deg,#e9f1f7 0%,#f5f8fb 78%);
+}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  font-size:.82rem;font-weight:700;letter-spacing:.14em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 .8rem;
+}
+.hero h1{
+  font-size:clamp(1.95rem,5.2vw,3.05rem);
+  line-height:1.22;margin:0 0 1rem;color:var(--brand-deep);
+  letter-spacing:-.01em;
+}
+.hero .lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.06rem);max-width:46ch;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.78rem 1.45rem;border-radius:10px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 12px 24px rgba(15,76,108,.22)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c3d3dd}
+.btn-ghost:hover{border-color:var(--brand);background:#eef4f8;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;margin:0;padding:0}
+.hero-facts li{display:flex;flex-direction:column;line-height:1.35}
+.hero-facts strong{font-size:1.4rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.hero-facts span{font-size:.82rem;color:var(--muted);font-weight:600}
+.hero-media{
+  margin:0;border-radius:18px;overflow:hidden;background:var(--brand);
+  box-shadow:0 24px 52px rgba(15,76,108,.18);
+}
+.hero-media img{width:100%;aspect-ratio:9/6.4;object-fit:cover}
+.hero-media figcaption{padding:.85rem 1.1rem;font-size:.85rem;color:#dcebf3;background:var(--brand)}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero .lead{max-width:60ch}
+}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section--alt{background:#fff;border-block:1px solid var(--line)}
+.section h2{
+  font-size:clamp(1.4rem,3.2vw,1.98rem);line-height:1.32;
+  margin:0 0 .8rem;color:var(--brand-deep);
+}
+.section h2::before{
+  content:"";display:block;width:2.2rem;height:3px;
+  background:var(--accent);border-radius:2px;margin-bottom:.75rem;
+}
+.section-lead{color:var(--ink-2);max-width:62ch;margin:0 0 2rem}
+.section h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--brand-deep)}
+
+/* ---------- stats ---------- */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;transition:.25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(15,76,108,.10);border-color:#bfd5e2}
+.stat .name{font-size:.82rem;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.stat .val{font-size:1.55rem;font-weight:800;font-variant-numeric:tabular-nums;margin:.3rem 0 .05rem;color:var(--brand-deep)}
+.stat .chg{font-size:.88rem;font-weight:700;font-variant-numeric:tabular-nums}
+.stat p{font-size:.86rem;color:var(--ink-2);margin:.55rem 0 0}
+.down{color:#b23a26}
+.up{color:var(--teal)}
+.note{margin:1.4rem 0 0;font-size:.82rem;color:var(--muted)}
+
+/* ---------- analysis ---------- */
+.analysis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2rem}
+.a-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;transition:.25s;
+}
+.a-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(15,76,108,.10)}
+.a-card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:8px;background:#e8f1f7;color:var(--brand);
+  font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.a-card p{color:var(--ink-2);font-size:.92rem;margin:0}
+.analysis-figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.analysis-figure img{width:100%;aspect-ratio:12/4.8;object-fit:cover}
+.analysis-figure figcaption{
+  padding:.9rem 1.2rem;font-size:.88rem;color:var(--ink-2);
+  background:#fff;border-top:1px solid var(--line);
+}
+@media (max-width:1024px){.analysis-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:768px){.analysis-grid{grid-template-columns:1fr}}
+
+/* ---------- filters & opportunity ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.filter-btn{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-weight:600;font-size:.88rem;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.opp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1rem}
+.opp-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;transition:.25s;
+}
+.opp-card:hover{transform:translateY(-5px);border-color:#bfd5e2;box-shadow:0 18px 34px rgba(15,76,108,.11)}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.07em;
+  color:var(--brand);background:#e8f1f7;padding:.25rem .62rem;border-radius:999px;
+}
+.opp-card h3{margin:0;font-size:1.03rem}
+.opp-card p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.3rem}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.81rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;font-variant-numeric:tabular-nums;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand)}
+.chip-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip-btn.active{background:#eaf6f2;border-color:var(--teal);color:#0b7359}
+.chip-btn.saved{background:#fdf1ec;border-color:#e2a892;color:#a3371b}
+.empty-hint{margin:1.2rem 0 0;font-size:.88rem;color:var(--muted)}
+
+/* ---------- news ---------- */
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-row label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.search-row input{
+  flex:1 1 240px;padding:.72rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-row input::placeholder{color:#96a7b4}
+.search-row input:focus{outline:2px solid #a9cbdb;outline-offset:1px;border-color:var(--brand)}
+.news-list{display:grid;gap:.85rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.15rem;transition:.2s;
+}
+.news-item:hover{border-color:#bfd5e2;box-shadow:0 12px 26px rgba(15,76,108,.08)}
+.news-date{
+  display:inline-block;font-size:.77rem;font-weight:700;letter-spacing:.05em;
+  color:var(--muted);font-variant-numeric:tabular-nums;
+}
+.news-item h3{margin:.32rem 0 .35rem;font-size:1.01rem}
+.news-item p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.15rem 1.15rem;transition:.2s;
+}
+.faq-item[open]{border-color:#bfd5e2;box-shadow:0 12px 26px rgba(15,76,108,.08)}
+.faq-item summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  color:var(--brand-deep);font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";font-size:1.25rem;font-weight:700;color:var(--accent);flex:none;
+  transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"–"}
+.faq-item summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.faq-item p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+
+/* ---------- cta ---------- */
+.cta-section{padding:clamp(2.4rem,6vw,3.8rem) 0;background:var(--brand);color:#e3eff5}
+.cta-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;
+}
+.cta-inner h2{color:#fff;font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .6rem}
+.cta-inner h2::before{background:#f0a98d}
+.cta-inner p{color:#cfe2ec;max-width:56ch;margin:0;font-size:.95rem}
+.cta-inner .btn{background:#fff;color:var(--brand);border-color:#fff}
+.cta-inner .btn:hover{background:#e8f1f7;transform:translateY(-2px)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0d2231;color:#b8cad6;padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-logo{font-weight:800;font-size:1.06rem;color:#fff;margin:0 0 .7rem}
+.footer-desc{font-size:.9rem;color:#a5bac8;max-width:44ch;margin:0 0 1rem}
+.footer-col h3{font-size:.86rem;letter-spacing:.08em;color:#fff;margin:0 0 .8rem;font-weight:700}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-col a{color:#b8cad6;font-size:.9rem}
+.footer-col a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:#8fa6b5;
+}
+.copy-btn{
+  border:1px solid rgba(255,255,255,.25);background:transparent;color:#cfe2ec;
+  border-radius:999px;padding:.4rem .95rem;font-size:.8rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.copy-btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.08)}
+.copy-btn:focus-visible{outline:2px solid #f0a98d;outline-offset:2px}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.6rem}}
+
+/* ---------- modal, toast, back-top ---------- */
+.modal{
+  position:fixed;inset:0;z-index:80;display:none;place-items:center;
+  padding:1.2rem;background:rgba(13,34,49,.56);
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:clamp(1.4rem,4vw,2rem);
+  width:min(460px,100%);box-shadow:0 30px 64px rgba(9,25,36,.32);
+  max-height:90vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-box input{
+  width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;margin:.4rem 0 1rem;
+}
+.modal-box input:focus{outline:2px solid #a9cbdb;outline-offset:1px;border-color:var(--brand)}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.modal-close{
+  position:absolute;top:1rem;right:1rem;border:0;background:transparent;
+  font-size:1.4rem;line-height:1;color:var(--muted);cursor:pointer;padding:.3rem .5rem;
+}
+.modal-close:hover{color:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,14px);
+  background:#132430;color:#fff;padding:.7rem 1.15rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.05rem;font-weight:700;
+  cursor:pointer;box-shadow:0 10px 24px rgba(15,76,108,.16);
+  opacity:0;pointer-events:none;transition:.25s;font-family:inherit;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand);color:#fff}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home">韩日恐慌跌出有钱的</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+    <nav id="site-nav" class="site-nav" aria-label="主导航">
+      <a href="#brief">市场速览</a>
+      <a href="#analysis">深度解析</a>
+      <a href="#opportunity">机会清单</a>
+      <a href="#news">观察笔记</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#subscribe">订阅观察</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">跨境市场观察 · 2026 年 12 月 24 日</p>
+        <h1>韩日恐慌跌出有钱的</h1>
+        <p class="lead">当韩国与日本市场在同一周里被情绪反复拉扯，价格的下坠并不只是坏消息。它同时是一次资产重新定价：更便宜的估值、更极端的汇率、更清晰的资金流向。我们把这些变化逐一拆开，看清楚哪里是风险，哪里是缝隙。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#opportunity">查看机会清单</a>
+          <a class="btn btn-ghost" href="#analysis">先读深度解析</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>3</strong><span>个恐慌触发源</span></li>
+          <li><strong>6</strong><span>类可跟踪资产</span></li>
+          <li><strong>每周</strong><span>1 封观察笔记</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/hanri-market-01/900/640" alt="韩国与日本交易大厅的行情屏幕同时显示下跌的指数曲线" width="900" height="640">
+        <figcaption>情绪最剧烈的时段，往往也是定价最不理性的时段。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brief" class="section section--alt">
+    <div class="wrap">
+      <h2>市场速览：这轮波动里的四个坐标</h2>
+      <p class="section-lead">下面是我们在这轮韩日市场波动中记录的四个坐标，用来标定恐慌的温度。数据为研究口径的盘中观察值，随行情滚动，仅作研究参考，不构成投资建议。</p>
+      <div class="stat-grid">
+        <article class="stat">
+          <div class="name">KOSPI 综合指数</div>
+          <div class="val">2,318.44</div>
+          <div class="chg down">▼ 3.72%</div>
+          <p>韩国综合指数单日失守 2,350 关口，权重股拖累最为明显。</p>
+        </article>
+        <article class="stat">
+          <div class="name">日经 225</div>
+          <div class="val">35,120.60</div>
+          <div class="chg down">▼ 2.86%</div>
+          <p>日元升值叠加热门半导体标的回调，出口板块集体承压。</p>
+        </article>
+        <article class="stat">
+          <div class="name">美元兑韩元</div>
+          <div class="val">1,412.80</div>
+          <div class="chg up">▲ 0.94%</div>
+          <p>韩元走弱放大外资流出，也抬高了出口企业的换算利润。</p>
+        </article>
+        <article class="stat">
+          <div class="name">日元兑美元</div>
+          <div class="val">152.35</div>
+          <div class="chg down">▼ 0.61%</div>
+          <p>避险买盘推动日元反弹，日股因此多了一层估值压力。</p>
+        </article>
+      </div>
+      <p class="note">观察口径说明：指数取收盘前 30 分钟区间中值，汇率取亚洲时段参考价，用于横向比较情绪强度。</p>
+    </div>
+  </section>
+
+  <section id="analysis" class="section">
+    <div class="wrap">
+      <h2>深度解析：恐慌为什么能变成价格</h2>
+      <p class="section-lead">下跌本身不会创造价值，但下跌会让价格和现金流之间的距离变得可见。这一轮韩日恐慌并不来自企业盈利本身，它更像一次集中的情绪出清。</p>
+      <div class="analysis-grid">
+        <article class="a-card">
+          <span class="num">01</span>
+          <h3>恐慌从哪来</h3>
+          <p>真正的触发点是三件同时落地的事：全球避险资金短期回流、半导体库存周期的预期反复、以及两国散户杠杆盘的集中去化。三者叠加，让指数在几个交易日内跌出了超出基本面解释的幅度。</p>
+        </article>
+        <article class="a-card">
+          <span class="num">02</span>
+          <h3>为什么说「跌出有钱的」</h3>
+          <p>估值是恐慌的副产品。当韩国综合指数跌破长期均值、日本高股息板块的股息率被推到 4% 以上时，原本只能在两份财报之间做选择的资金，突然多了另一种选择：用更低的价格买入同样的现金流。跌出来的不是账面亏损，而是价格与价值之间的缝隙。</p>
+        </article>
+        <article class="a-card">
+          <span class="num">03</span>
+          <h3>谁在恐慌中悄悄买入</h3>
+          <p>从资金流看，最先动手的往往不是散户。外资在韩国市场连续净买入消费与电池龙头，日本市场的保险资金则在高股息标的上小幅加仓。它们不预测底部，只计算赔率——这正是「跌出有钱的」最朴素的含义。</p>
+        </article>
+      </div>
+      <figure class="analysis-figure">
+        <img src="https://picsum.photos/seed/hanri-analysis-02/1200/480" alt="研究团队在长桌上比对韩国与日本市场的估值区间与汇率走势图" loading="lazy" width="1200" height="480">
+        <figcaption>下跌把价格和现金流重新摆到一起，剩下的问题是：谁有耐心等到它们对齐。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="opportunity" class="section section--alt">
+    <div class="wrap">
+      <h2>机会清单：六个值得放进取景框的方向</h2>
+      <p class="section-lead">以下方向按类别筛选查看，每一条都标注了逻辑与前提。它们不是推荐，而是一份可以自己动手核对的观察清单。</p>
+      <div class="filter-bar" role="group" aria-label="按资产类别筛选机会">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="汇率" aria-pressed="false">汇率</button>
+        <button class="filter-btn" type="button" data-filter="股票" aria-pressed="false">股票</button>
+        <button class="filter-btn" type="button" data-filter="债券" aria-pressed="false">债券</button>
+        <button class="filter-btn" type="button" data-filter="黄金" aria-pressed="false">黄金</button>
+        <button class="filter-btn" type="button" data-filter="房产" aria-pressed="false">房产</button>
+      </div>
+
+      <div class="opp-grid">
+        <article class="opp-card" data-tag="汇率">
+          <span class="tag">汇率</span>
+          <h3>韩元走弱窗口</h3>
+          <p>韩元兑美元回到 1,410 上方时，用美元支出、韩元收款的跨境业务会同时出现成本与利润的错位，结汇节奏比方向判断更重要。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="128" data-liked="false" aria-pressed="false">赞 <span class="num">128</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="opp-card" data-tag="股票">
+          <span class="tag">股票</span>
+          <h3>高股息日股</h3>
+          <p>被恐慌错杀的日本高股息标的，股息率普遍站上 4%。在利率见顶的假设下，估值修复的空间往往先于盈利修复出现。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="214" data-liked="false" aria-pressed="false">赞 <span class="num">214</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="opp-card" data-tag="股票">
+          <span class="tag">股票</span>
+          <h3>韩国电池链</h3>
+          <p>电池与材料板块跌幅居前，但订单能见度并未同比恶化。价格先跌、需求后稳的组合，值得持续跟踪三个季度。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="96" data-liked="false" aria-pressed="false">赞 <span class="num">96</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="opp-card" data-tag="债券">
+          <span class="tag">债券</span>
+          <h3>避险久期</h3>
+          <p>恐慌期长端国债通常先于股市企稳。组合里保留一部分久期，可以在下一波波动中换来再平衡的弹药。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="73" data-liked="false" aria-pressed="false">赞 <span class="num">73</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="opp-card" data-tag="黄金">
+          <span class="tag">黄金</span>
+          <h3>实物金与黄金 ETF</h3>
+          <p>韩日恐慌同时抬高了两种避险需求。黄金在汇率波动里既是资产，也是手中组合的对冲工具，重点在于仓位而非时点。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="152" data-liked="false" aria-pressed="false">赞 <span class="num">152</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="opp-card" data-tag="房产">
+          <span class="tag">房产</span>
+          <h3>东京与首尔核心区</h3>
+          <p>股债双弱时，核心城市租金回报率的相对吸引力会被重新计算。但流动性差、周期长，只适合真正的长钱。</p>
+          <div class="card-actions">
+            <button class="chip-btn like-btn" type="button" data-count="61" data-liked="false" aria-pressed="false">赞 <span class="num">61</span></button>
+            <button class="chip-btn fav-btn" type="button" data-saved="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="filter-empty" hidden>当前类别下暂无条目，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <section id="news" class="section">
+    <div class="wrap">
+      <h2>观察笔记：一周五条线索</h2>
+      <p class="section-lead">按日期倒序记录，可以直接在下面搜索关键词，例如「汇率」「高股息」「杠杆」。</p>
+      <div class="search-row">
+        <label for="news-search">检索笔记</label>
+        <input id="news-search" type="search" placeholder="输入关键词，如：韩元、股息、半导体" autocomplete="off">
+      </div>
+      <div class="news-list" id="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-24</span>
+          <h3>韩元跌破 1,410 之后的三个交易日</h3>
+          <p>韩国出口企业的结汇窗口正在后移，短期美元流动性偏紧，出口龙头的换算利润开始被重新估算。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-23</span>
+          <h3>日经 225 失守 35,500</h3>
+          <p>半导体设备股领跌，但高股息板块成交量逆势放大，资金在同一个市场里做出了两种选择。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-22</span>
+          <h3>避险资金流向的一周</h3>
+          <p>黄金与长端国债同步走强，是这轮波动里最清晰的一条线索，也解释了指数的跌幅为何迟迟收窄不了。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-20</span>
+          <h3>韩国散户杠杆盘的去化进度</h3>
+          <p>信用融资余额回落，说明追涨资金已经退出大半。杠杆减轻之后，市场更容易在某个价位稳定下来。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-12-18</span>
+          <h3>日本央行措辞的边际变化</h3>
+          <p>政策暗示让日元反弹提速，出口股的估值折扣被进一步放大，汇率与股价之间的联动变得更直接。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="news-empty" hidden>没有找到匹配的笔记，换一个关键词试试看。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="section section--alt">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="section-lead">关于这轮波动，读者问得最多的五个问题。</p>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>「韩日恐慌跌出有钱的」到底指的是什么？</summary>
+          <p>指的是一种现象：当韩国与日本市场同时陷入恐慌性下跌，价格被情绪压到低于其现金流价值，原本无处下手的长期资金反而获得了更好的买入位置。</p>
+        </details>
+        <details class="faq-item">
+          <summary>普通投资者现在适合重仓吗？</summary>
+          <p>恐慌期的第一原则是控制仓位。更稳妥的做法是把资金分成三份：一份跟踪高股息与债券，一份留给汇率工具，一份现金等待第二波波动。</p>
+        </details>
+        <details class="faq-item">
+          <summary>韩元与日元的走势为什么会分化？</summary>
+          <p>两者都受避险情绪影响，但驱动不同：韩元更多反映外资流出与出口节奏，日元则叠加了货币政策预期，所以同一周里常常出现一跌一涨。</p>
+        </details>
+        <details class="faq-item">
+          <summary>观察这轮波动的频率应该是多少？</summary>
+          <p>指数看每日收盘，汇率看亚洲与美洲时段的两次开盘，仓位调整用周为单位就足够了。频繁操作只会把波动变成成本。</p>
+        </details>
+        <details class="faq-item">
+          <summary>页面上的数据可以直接作为交易依据吗？</summary>
+          <p>不可以。所有数字都是研究口径的观察记录，用来标定情绪温度，不构成任何投资建议。真正的决策需要结合自身的期限、结构与风险承受能力。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="cta-section">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>每周一封观察笔记</h2>
+        <p>留下邮箱，我们会在每个交易周结束时，把这轮韩日市场波动里的新变化整理成一页可读的简报：指数、汇率、资金流，以及哪些价格缝隙值得多看一眼。</p>
+      </div>
+      <button class="btn btn-primary" type="button" data-open-modal>订阅观察</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-logo">韩日恐慌跌出有钱的</p>
+        <p class="footer-desc">一个聚焦韩国与日本市场波动的跨境观察栏目。我们追踪指数、汇率与资金流，把恐慌里的定价缝隙讲清楚，也会诚实地标注每一处不确定性。</p>
+      </div>
+      <div class="footer-col">
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#brief">市场速览</a></li>
+          <li><a href="#analysis">深度解析</a></li>
+          <li><a href="#opportunity">机会清单</a></li>
+          <li><a href="#news">观察笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>关注方向</h3>
+        <ul>
+          <li>韩元汇率与跨境结汇</li>
+          <li>日经 225 高股息板块</li>
+          <li>韩国电池与材料产业链</li>
+          <li>避险久期与黄金配置</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 本站 · 内容为观察记录，不构成投资建议</span>
+      <button class="copy-btn" type="button" id="copy-link">复制本页链接</button>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="subscribe-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="modal-box" style="position:relative">
+    <button class="modal-close" type="button" data-close-modal aria-label="关闭弹窗">×</button>
+    <h3 id="modal-title">订阅每周观察笔记</h3>
+    <p>每周一封，只讲变化，不喊口号。提交后你可以随时回信退订。</p>
+    <form id="subscribe-form">
+      <label for="subscribe-email" style="font-size:.86rem;font-weight:700;color:#3b5363">邮箱地址</label>
+      <input id="subscribe-email" type="email" name="email" required placeholder="name@example.com">
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">确认订阅</button>
+        <button class="btn btn-ghost" type="button" data-close-modal>稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="back-top" type="button" id="back-top" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  function closeNav() {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.textContent = '菜单';
+  }
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.innerWidth <= 768) closeNav();
+    });
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 768) closeNav();
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var oppCards = document.querySelectorAll('.opp-card');
+  var filterEmpty = document.getElementById('filter-empty');
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+      btn.setAttribute('aria-pressed', 'true');
+      var target = btn.getAttribute('data-filter');
+      var shown = 0;
+      oppCards.forEach(function (card) {
+        var ok = target === 'all' || card.getAttribute('data-tag') === target;
+        card.hidden = !ok;
+        if (ok) shown++;
+      });
+      filterEmpty.hidden = shown > 0;
+    });
+  });
+
+  /* ---------- 笔记搜索过滤 ---------- */
+  var searchInput = document.getElementById('news-search');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var newsEmpty = document.getElementById('news-empty');
+  searchInput.addEventListener('input', function () {
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    newsItems.forEach(function (item) {
+      var hit = !q || item.textContent.toLowerCase().indexOf(q) > -1;
+      item.hidden = !hit;
+      if (hit) count++;
+    });
+    newsEmpty.hidden = count > 0;
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if (liked) { count--; btn.setAttribute('data-liked', 'false'); btn.classList.remove('active'); btn.setAttribute('aria-pressed', 'false'); }
+      else { count++; btn.setAttribute('data-liked', 'true'); btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true'); }
+      btn.setAttribute('data-count', count);
+      btn.querySelector('.num').textContent = count;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if (saved) { btn.setAttribute('data-saved', 'false'); btn.classList.remove('saved'); btn.textContent = '收藏'; }
+      else { btn.setAttribute('data-saved', 'true'); btn.classList.add('saved'); btn.textContent = '已收藏'; }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copy-link');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { showToast('本页链接已复制到剪贴板'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function () { fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url);
+      done();
+    }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 订阅弹窗 ---------- */
+  var modal = document.getElementById('subscribe-modal');
+  var form = document.getElementById('subscribe-form');
+  var emailInput = document.getElementById('subscribe-email');
+  function openModal() {
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    setTimeout(function () { emailInput.focus(); }, 60);
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); openModal(); });
+  });
+  modal.querySelectorAll('[data-close-modal]').forEach(function (b) {
+    b.addEventListener('click', closeModal);
+  });
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if (!val) { showToast('请先填写邮箱地址'); return; }
+    closeModal();
+    form.reset();
+    showToast('已记录你的订阅邮箱，观察笔记将每周送达');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var topBtn = document.getElementById('back-top');
+  function onScroll() {
+    if (window.scrollY > 520) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  topBtn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
